@@ -5,7 +5,12 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14,<3.15"
 dependencies = [
-    "marimo[recommended]",
+    "anywidget>=0.11.0",
+    "duckdb>=1.5.6",
+    "marimo[recommended]==0.25.1",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
     "python-dotenv",
     "requests",
+    "traitlets>=5.16.1",
 ]

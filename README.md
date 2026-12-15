@@ -88,7 +88,11 @@ This feature makes the database more accessible to users who are unfamiliar with
 
 The results will distinguish between potential thermal habitat suitability and historical species observations rather than guaranteeing that a particular species currently inhabits a river.
 
+6. Live conditions and a catch-focused AI mode (added after first build)
 
+Each gauge marker on the map also shows, on click: the summer average and max water temperature (from our `daily_temps` table), and a live "right now" reading fetched on the spot from USGS's real-time water services. Not every gauge reports live temperature, and when one does not, the app says so rather than guessing a number.
+
+The AI step now also accepts catch-oriented questions like "I'm in Portland, Oregon, where should I go catch fish?". For these, the AI extracts a place name and (optionally) a species, a free public geocoding service (OpenStreetMap/Nominatim) turns the place name into coordinates, and the app finds the nearest real gauges to that point using our own `stations` table, then reuses the same thermal-suitability logic as the habitat mode to say which species have a chance there. The AI also suggests common bait/lures for the recommended species; this part is general fishing knowledge from the AI model, not sourced from our database, and is always labeled as such.
 
 ## How to use it
 

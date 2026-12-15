@@ -1,0 +1,6 @@
+species_id,common_name,scientific_name,max_temp_c,threshold_note
+1,Brook Trout,Salvelinus fontinalis,20,"Growth and feeding decline above about 20C; upper incipient lethal temperature is near 25C (Behnke 2002)."
+2,Brown Trout,Salmo trutta,22,"Commonly found in 5-25C water and tolerate 0-30C; swimming performance drops above 22C (USGS NAS Fact Sheet, Salmo trutta; Elliott and Elliott 2010)."
+3,Rainbow Trout,Oncorhynchus mykiss,21,"Growth and activity decline above about 21C; upper incipient lethal temperature is near 25-26C (Behnke 2002)."
+4,Cutthroat Trout,Oncorhynchus clarkii,20,"Prefers cooler water than rainbow trout; stress and avoidance begin above about 20C (Behnke 2002)."
+5,Bull Trout,Salvelinus confluentus,15,"The most thermally sensitive US trout; needs cold, clean, complex, connected habitat and is rarely found above 15C (U.S. Fish and Wildlife Service species profile)."
